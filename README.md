@@ -63,7 +63,14 @@ git clone http://47.236.135.77:8091/ctm/frontend/alpha-web-vue3.git
 
 ![VM options](./p5.png)
 
-| Service | Paste here |
-|---------|------------|
-| Gateway | `PASTE GATEWAY JVM PARAMETERS HERE` |
-| Others | `PASTE OTHER SERVICES JVM PARAMETERS HERE` |
+**Gateway** (`AlphaGatewayApplication`):
+
+```text
+-Xms512m -Xmx1024m --add-opens=java.base/java.lang=ALL-UNNAMED
+```
+
+**Other services:**
+
+```text
+--add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.math=ALL-UNNAMED --add-opens=java.base/sun.net.util=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED --add-opens=java.base/java.security=ALL-UNNAMED --add-opens=java.base/java.text=ALL-UNNAMED --add-opens=java.base/java.time=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/jdk.internal.module=ALL-UNNAMED --add-opens=java.base/sun.security.util=ALL-UNNAMED
+```
