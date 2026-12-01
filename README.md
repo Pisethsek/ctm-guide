@@ -74,3 +74,22 @@ git clone http://47.236.135.77:8091/ctm/frontend/alpha-web-vue3.git
 ```text
 --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.math=ALL-UNNAMED --add-opens=java.base/sun.net.util=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED --add-opens=java.base/java.security=ALL-UNNAMED --add-opens=java.base/java.text=ALL-UNNAMED --add-opens=java.base/java.time=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/jdk.internal.module=ALL-UNNAMED --add-opens=java.base/sun.security.util=ALL-UNNAMED
 ```
+
+## 5. Frontend (`alpha-web-vue3`)
+
+In the project root:
+
+1. Create **`.env.development.local`** (use your team’s env values).
+2. In **`package.json`**, set:
+
+```json
+"vue-plugin-hiprint": "^0.0.60",
+"vue3-tree-org": "4.1.0-beta.6"
+```
+
+3. Install and run:
+
+```bash
+pnpm install
+pnpm run dev
+```
